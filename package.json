@@ -1,0 +1,22 @@
+{
+  "name": "creature-rpg",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:client": "pnpm --filter @creature/client dev",
+    "dev:server": "pnpm --filter @creature/server dev",
+    "build": "pnpm -r build",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "typecheck": "pnpm -r typecheck",
+    "validate-content": "pnpm --filter @creature/content validate"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "eslint": "^9.15.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.14.0",
+    "vitest": "^2.1.4"
+  }
+}

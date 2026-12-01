@@ -1,0 +1,629 @@
+[
+  {
+    "id": "quick_strike",
+    "name": "Quick Strike",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 35,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror"],
+    "critStage": 0,
+    "effects": []
+  },
+  {
+    "id": "scowl",
+    "name": "Scowl",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "target": "all_enemies",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "stat_stage", "stat": "def", "stages": -1, "chance": 100, "target": "target" }
+    ]
+  },
+  {
+    "id": "whimper",
+    "name": "Whimper",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 40,
+    "priority": 0,
+    "target": "all_enemies",
+    "flags": ["sound", "protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "stat_stage", "stat": "atk", "stages": -1, "chance": 100, "target": "target" }
+    ]
+  },
+  {
+    "id": "dash_bolt",
+    "name": "Dash Bolt",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror"],
+    "critStage": 0,
+    "effects": []
+  },
+  {
+    "id": "feral_rush",
+    "name": "Feral Rush",
+    "type": "normal",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 85,
+    "pp": 20,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "recoil", "fractionOfDamage": 0.25 }
+    ]
+  },
+  {
+    "id": "rapid_flurry",
+    "name": "Rapid Flurry",
+    "type": "normal",
+    "category": "physical",
+    "power": 18,
+    "accuracy": 85,
+    "pp": 15,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "multi_hit", "min": 2, "max": 5 }
+    ]
+  },
+  {
+    "id": "battle_stance",
+    "name": "Battle Stance",
+    "type": "fighting",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "target": "self",
+    "flags": [],
+    "critStage": 0,
+    "effects": [
+      { "kind": "stat_stage", "stat": "atk", "stages": 1, "chance": 100, "target": "user" },
+      { "kind": "stat_stage", "stat": "def", "stages": 1, "chance": 100, "target": "user" }
+    ]
+  },
+  {
+    "id": "first_aid_rest",
+    "name": "First Aid Rest",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "target": "self",
+    "flags": [],
+    "critStage": 0,
+    "effects": [
+      { "kind": "heal", "fractionOfMaxHp": 0.5 }
+    ]
+  },
+  {
+    "id": "cinder_puff",
+    "name": "Cinder Puff",
+    "type": "fire",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror", "ballistics"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "burn", "chance": 10, "target": "target" }
+    ]
+  },
+  {
+    "id": "flame_pounce",
+    "name": "Flame Pounce",
+    "type": "fire",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror", "defrost"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "stat_stage", "stat": "spe", "stages": 1, "chance": 100, "target": "user" }
+    ]
+  },
+  {
+    "id": "scorch_wave",
+    "name": "Scorch Wave",
+    "type": "fire",
+    "category": "special",
+    "power": 95,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "target": "all_enemies",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "burn", "chance": 10, "target": "target" }
+    ]
+  },
+  {
+    "id": "blaze_torrent",
+    "name": "Blaze Torrent",
+    "type": "fire",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "burn", "chance": 10, "target": "target" }
+    ]
+  },
+  {
+    "id": "sunburst_charge",
+    "name": "Sunburst Charge",
+    "type": "fire",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror", "defrost"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "recoil", "fractionOfDamage": 0.33 },
+      { "kind": "inflict_status", "status": "burn", "chance": 10, "target": "target" }
+    ]
+  },
+  {
+    "id": "searing_sparks",
+    "name": "Searing Sparks",
+    "type": "fire",
+    "category": "status",
+    "power": null,
+    "accuracy": 85,
+    "pp": 15,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "burn", "chance": 100, "target": "target" }
+    ]
+  },
+  {
+    "id": "bubble_spray",
+    "name": "Bubble Spray",
+    "type": "water",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "target": "all_enemies",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "stat_stage", "stat": "spe", "stages": -1, "chance": 10, "target": "target" }
+    ]
+  },
+  {
+    "id": "aqua_dart",
+    "name": "Aqua Dart",
+    "type": "water",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 1,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror"],
+    "critStage": 0,
+    "effects": []
+  },
+  {
+    "id": "rippling_pulse",
+    "name": "Rippling Pulse",
+    "type": "water",
+    "category": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror", "pulse", "distance"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "custom", "handlerId": "chance_confusion_20" }
+    ]
+  },
+  {
+    "id": "crash_surge",
+    "name": "Crash Surge",
+    "type": "water",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "target": "all_others",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": []
+  },
+  {
+    "id": "boiling_spout",
+    "name": "Boiling Spout",
+    "type": "water",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror", "defrost"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "burn", "chance": 30, "target": "target" }
+    ]
+  },
+  {
+    "id": "frost_shard",
+    "name": "Frost Shard",
+    "type": "ice",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": []
+  },
+  {
+    "id": "glacier_beam",
+    "name": "Glacier Beam",
+    "type": "ice",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "freeze", "chance": 10, "target": "target" }
+    ]
+  },
+  {
+    "id": "leaf_whip",
+    "name": "Leaf Whip",
+    "type": "grass",
+    "category": "physical",
+    "power": 45,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror"],
+    "critStage": 0,
+    "effects": []
+  },
+  {
+    "id": "sap_siphon",
+    "name": "Sap Siphon",
+    "type": "grass",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "drain", "fractionOfDamage": 0.5 }
+    ]
+  },
+  {
+    "id": "verdant_drain",
+    "name": "Verdant Drain",
+    "type": "grass",
+    "category": "special",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "drain", "fractionOfDamage": 0.5 }
+    ]
+  },
+  {
+    "id": "razor_petal",
+    "name": "Razor Petal",
+    "type": "grass",
+    "category": "physical",
+    "power": 55,
+    "accuracy": 95,
+    "pp": 25,
+    "priority": 0,
+    "target": "all_enemies",
+    "flags": ["protectable", "mirror"],
+    "critStage": 1,
+    "effects": []
+  },
+  {
+    "id": "sleep_pollen",
+    "name": "Sleep Pollen",
+    "type": "grass",
+    "category": "status",
+    "power": null,
+    "accuracy": 75,
+    "pp": 15,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror", "powder"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "sleep", "chance": 100, "target": "target" }
+    ]
+  },
+  {
+    "id": "venom_spore",
+    "name": "Venom Spore",
+    "type": "poison",
+    "category": "status",
+    "power": null,
+    "accuracy": 90,
+    "pp": 20,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror", "powder"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "toxic", "chance": 100, "target": "target" }
+    ]
+  },
+  {
+    "id": "thorn_volley",
+    "name": "Thorn Volley",
+    "type": "grass",
+    "category": "physical",
+    "power": 25,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror", "ballistics"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "multi_hit", "min": 2, "max": 5 }
+    ]
+  },
+  {
+    "id": "photosynthesis",
+    "name": "Photosynthesis",
+    "type": "grass",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 5,
+    "priority": 0,
+    "target": "self",
+    "flags": [],
+    "critStage": 0,
+    "effects": [
+      { "kind": "heal", "fractionOfMaxHp": 0.5 },
+      { "kind": "custom", "handlerId": "weather_adjusted_heal" }
+    ]
+  },
+  {
+    "id": "crag_smash",
+    "name": "Crag Smash",
+    "type": "rock",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "target": "all_enemies",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "flinch", "chance": 30 }
+    ]
+  },
+  {
+    "id": "stone_bastion",
+    "name": "Stone Bastion",
+    "type": "rock",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "target": "self",
+    "flags": [],
+    "critStage": 0,
+    "effects": [
+      { "kind": "stat_stage", "stat": "def", "stages": 2, "chance": 100, "target": "user" }
+    ]
+  },
+  {
+    "id": "shadow_snap",
+    "name": "Shadow Snap",
+    "type": "dark",
+    "category": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror", "bite"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "flinch", "chance": 30 }
+    ]
+  },
+  {
+    "id": "dusk_slash",
+    "name": "Dusk Slash",
+    "type": "dark",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror"],
+    "critStage": 1,
+    "effects": [
+      { "kind": "damage_modifier", "handlerId": "boost_if_target_statused" }
+    ]
+  },
+  {
+    "id": "sand_cloud",
+    "name": "Sand Cloud",
+    "type": "ground",
+    "category": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "stat_stage", "stat": "acc", "stages": -1, "chance": 100, "target": "target" }
+    ]
+  },
+  {
+    "id": "gale_gust",
+    "name": "Gale Gust",
+    "type": "flying",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 35,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror", "distance"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "damage_modifier", "handlerId": "double_if_target_airborne" }
+    ]
+  },
+  {
+    "id": "sky_dive",
+    "name": "Sky Dive",
+    "type": "flying",
+    "category": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 35,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror", "distance"],
+    "critStage": 0,
+    "effects": []
+  },
+  {
+    "id": "tempest_sweep",
+    "name": "Tempest Sweep",
+    "type": "flying",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["contact", "protectable", "mirror", "distance"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "recoil", "fractionOfDamage": 0.33 }
+    ]
+  },
+  {
+    "id": "spark_jolt",
+    "name": "Spark Jolt",
+    "type": "electric",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "paralysis", "chance": 10, "target": "target" }
+    ]
+  },
+  {
+    "id": "stun_pulse",
+    "name": "Stun Pulse",
+    "type": "electric",
+    "category": "status",
+    "power": null,
+    "accuracy": 90,
+    "pp": 20,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "paralysis", "chance": 100, "target": "target" }
+    ]
+  },
+  {
+    "id": "volt_surge",
+    "name": "Volt Surge",
+    "type": "electric",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "target": "single_enemy",
+    "flags": ["protectable", "mirror"],
+    "critStage": 0,
+    "effects": [
+      { "kind": "inflict_status", "status": "paralysis", "chance": 10, "target": "target" }
+    ]
+  }
+]

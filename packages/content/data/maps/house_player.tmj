@@ -1,0 +1,597 @@
+{
+  "width": 10,
+  "height": 8,
+  "tilewidth": 16,
+  "tileheight": 16,
+  "layers": [
+    {
+      "name": "ground",
+      "type": "tilelayer",
+      "width": 10,
+      "height": 8,
+      "data": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        8,
+        8,
+        8,
+        10,
+        10,
+        8,
+        8,
+        8,
+        9,
+        9,
+        8,
+        8,
+        8,
+        10,
+        10,
+        8,
+        8,
+        8,
+        9,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "name": "decor_below",
+      "type": "tilelayer",
+      "width": 10,
+      "height": 8,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        11,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "decor_above",
+      "type": "tilelayer",
+      "width": 10,
+      "height": 8,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "collision",
+      "type": "tilelayer",
+      "width": 10,
+      "height": 8,
+      "data": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        9,
+        0,
+        0,
+        0,
+        10,
+        10,
+        0,
+        0,
+        0,
+        9,
+        9,
+        0,
+        0,
+        0,
+        10,
+        10,
+        0,
+        0,
+        0,
+        9,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        9,
+        9,
+        9,
+        9,
+        0,
+        0,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "name": "triggers",
+      "type": "objectgroup",
+      "objects": [
+        {
+          "id": 1,
+          "name": "warp_exit",
+          "type": "warp",
+          "x": 64,
+          "y": 112,
+          "width": 32,
+          "height": 16,
+          "properties": [
+            {
+              "name": "targetMap",
+              "type": "string",
+              "value": "town_start"
+            },
+            {
+              "name": "targetX",
+              "type": "int",
+              "value": 8
+            },
+            {
+              "name": "targetY",
+              "type": "int",
+              "value": 8
+            },
+            {
+              "name": "facing",
+              "type": "string",
+              "value": "down"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "entities",
+      "type": "objectgroup",
+      "objects": [
+        {
+          "id": 20,
+          "name": "mom_npc",
+          "type": "npc",
+          "x": 32,
+          "y": 48,
+          "properties": [
+            {
+              "name": "entityId",
+              "type": "string",
+              "value": "mom"
+            },
+            {
+              "name": "dialogueId",
+              "type": "string",
+              "value": "mom_rest"
+            },
+            {
+              "name": "facing",
+              "type": "string",
+              "value": "right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "name": "tileset",
+      "tilewidth": 16,
+      "tileheight": 16,
+      "image": "tileset.png",
+      "imagewidth": 128,
+      "imageheight": 128,
+      "tiles": [
+        {
+          "id": 0,
+          "properties": [
+            {
+              "name": "terrain",
+              "type": "string",
+              "value": "normal"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "properties": [
+            {
+              "name": "terrain",
+              "type": "string",
+              "value": "normal"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "properties": [
+            {
+              "name": "blocked",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "properties": [
+            {
+              "name": "blocked",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "properties": [
+            {
+              "name": "terrain",
+              "type": "string",
+              "value": "water"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "properties": [
+            {
+              "name": "terrain",
+              "type": "string",
+              "value": "tall_grass"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "properties": [
+            {
+              "name": "ledge",
+              "type": "string",
+              "value": "down"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "properties": [
+            {
+              "name": "terrain",
+              "type": "string",
+              "value": "normal"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "properties": [
+            {
+              "name": "blocked",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "properties": [
+            {
+              "name": "blocked",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "properties": [
+            {
+              "name": "terrain",
+              "type": "string",
+              "value": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "name": "id",
+      "type": "string",
+      "value": "house_player"
+    },
+    {
+      "name": "zoneId",
+      "type": "string",
+      "value": "pallet_town"
+    },
+    {
+      "name": "displayName",
+      "type": "string",
+      "value": "Player's House"
+    },
+    {
+      "name": "mapType",
+      "type": "string",
+      "value": "interior"
+    },
+    {
+      "name": "isIndoor",
+      "type": "bool",
+      "value": true
+    },
+    {
+      "name": "musicKey",
+      "type": "string",
+      "value": "bgm_interior"
+    },
+    {
+      "name": "weatherDefault",
+      "type": "string",
+      "value": "none"
+    },
+    {
+      "name": "allowBike",
+      "type": "bool",
+      "value": false
+    },
+    {
+      "name": "allowFly",
+      "type": "bool",
+      "value": false
+    }
+  ]
+}

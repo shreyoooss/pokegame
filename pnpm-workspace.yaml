@@ -1,0 +1,10 @@
+packages:
+  - 'packages/*'
+
+# pnpm 12+ requires explicit approval for packages that run install scripts.
+# esbuild downloads a platform-specific binary via a postinstall script;
+# this is required by Vite, Vitest, and tsx.
+allowBuilds:
+  esbuild: true
+  argon2: true
+  better-sqlite3: true

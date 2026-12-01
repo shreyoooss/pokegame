@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022"],
+    "noEmit": true,
+    "paths": {
+      "@creature/content": ["../content/src/index.ts"],
+      "@creature/shared": ["../shared/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "potion",
+    "name": "Potion",
+    "description": "Restores 20 HP to a creature.",
+    "pocket": "medicine",
+    "price": 200,
+    "sellPrice": 100,
+    "stackLimit": 99,
+    "usableIn": ["overworld", "battle", "on_creature"],
+    "consumable": true,
+    "effect": {
+      "kind": "heal_hp",
+      "amount": 20
+    }
+  },
+  {
+    "id": "super_potion",
+    "name": "Super Potion",
+    "description": "Restores 60 HP to a creature.",
+    "pocket": "medicine",
+    "price": 700,
+    "sellPrice": 350,
+    "stackLimit": 99,
+    "usableIn": ["overworld", "battle", "on_creature"],
+    "consumable": true,
+    "effect": {
+      "kind": "heal_hp",
+      "amount": 60
+    }
+  },
+  {
+    "id": "antidote",
+    "name": "Antidote",
+    "description": "Cures poison and toxic status conditions.",
+    "pocket": "medicine",
+    "price": 200,
+    "sellPrice": 100,
+    "stackLimit": 99,
+    "usableIn": ["overworld", "battle", "on_creature"],
+    "consumable": true,
+    "effect": {
+      "kind": "cure_status",
+      "statuses": ["poison", "toxic"]
+    }
+  },
+  {
+    "id": "awakening",
+    "name": "Awakening",
+    "description": "Wakes up a sleeping creature.",
+    "pocket": "medicine",
+    "price": 200,
+    "sellPrice": 100,
+    "stackLimit": 99,
+    "usableIn": ["overworld", "battle", "on_creature"],
+    "consumable": true,
+    "effect": {
+      "kind": "cure_status",
+      "statuses": ["sleep"]
+    }
+  },
+  {
+    "id": "revive",
+    "name": "Revive",
+    "description": "Revives a fainted creature with half its maximum HP.",
+    "pocket": "medicine",
+    "price": 2000,
+    "sellPrice": 1000,
+    "stackLimit": 99,
+    "usableIn": ["overworld", "battle", "on_creature"],
+    "consumable": true,
+    "effect": {
+      "kind": "revive",
+      "fractionOfMax": 0.5
+    }
+  },
+  {
+    "id": "ether",
+    "name": "Ether",
+    "description": "Restores 10 PP to a selected move.",
+    "pocket": "medicine",
+    "price": 1200,
+    "sellPrice": 600,
+    "stackLimit": 99,
+    "usableIn": ["overworld", "battle", "on_creature"],
+    "consumable": true,
+    "effect": {
+      "kind": "restore_pp",
+      "amount": 10,
+      "scope": "one_move"
+    }
+  },
+  {
+    "id": "poke_ball",
+    "name": "Poké Ball",
+    "description": "A standard device for catching wild creatures.",
+    "pocket": "catching",
+    "price": 200,
+    "sellPrice": 100,
+    "stackLimit": 99,
+    "usableIn": ["battle"],
+    "consumable": true,
+    "effect": {
+      "kind": "catch_ball",
+      "catchMultiplier": 1
+    }
+  },
+  {
+    "id": "great_ball",
+    "name": "Great Ball",
+    "description": "A good, high-performance Ball that provides a higher catch rate than a standard Poké Ball.",
+    "pocket": "catching",
+    "price": 600,
+    "sellPrice": 300,
+    "stackLimit": 99,
+    "usableIn": ["battle"],
+    "consumable": true,
+    "effect": {
+      "kind": "catch_ball",
+      "catchMultiplier": 1.5
+    }
+  },
+  {
+    "id": "ultra_ball",
+    "name": "Ultra Ball",
+    "description": "An ultra-high performance Ball that provides an even higher catch rate than a Great Ball.",
+    "pocket": "catching",
+    "price": 1200,
+    "sellPrice": 600,
+    "stackLimit": 99,
+    "usableIn": ["battle"],
+    "consumable": true,
+    "effect": {
+      "kind": "catch_ball",
+      "catchMultiplier": 2
+    }
+  },
+  {
+    "id": "bicycle",
+    "name": "Bicycle",
+    "description": "A folding bicycle that enables faster travel than running shoes.",
+    "pocket": "key",
+    "price": 0,
+    "sellPrice": 0,
+    "stackLimit": 1,
+    "usableIn": ["overworld"],
+    "consumable": false,
+    "effect": {
+      "kind": "key_item",
+      "flagId": "has_bicycle"
+    }
+  },
+  {
+    "id": "town_map",
+    "name": "Town Map",
+    "description": "A very convenient map that can be viewed anytime. It even shows your current location.",
+    "pocket": "key",
+    "price": 0,
+    "sellPrice": 0,
+    "stackLimit": 1,
+    "usableIn": ["overworld"],
+    "consumable": false,
+    "effect": {
+      "kind": "key_item",
+      "flagId": "has_town_map"
+    }
+  },
+  {
+    "id": "fire_stone",
+    "name": "Fire Stone",
+    "description": "A peculiar stone that can make certain species of creatures evolve. It has a warm, reddish glow.",
+    "pocket": "misc",
+    "price": 3000,
+    "sellPrice": 1500,
+    "stackLimit": 99,
+    "usableIn": ["overworld", "on_creature"],
+    "consumable": true,
+    "effect": {
+      "kind": "evolution_stone"
+    }
+  }
+]

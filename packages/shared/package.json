@@ -1,0 +1,16 @@
+{
+  "name": "@creature/shared",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "immer": "^11.2.10",
+    "zod": "^3.23.8"
+  }
+}

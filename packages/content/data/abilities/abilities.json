@@ -1,0 +1,85 @@
+[
+  {
+    "id": "pyro_surge",
+    "name": "Pyro Surge",
+    "description": "Powers up Fire-type moves when HP drops below one-third.",
+    "hooks": [
+      { "event": "on_before_move", "handlerId": "pinch_boost_fire" }
+    ]
+  },
+  {
+    "id": "tidal_surge",
+    "name": "Tidal Surge",
+    "description": "Powers up Water-type moves when HP drops below one-third.",
+    "hooks": [
+      { "event": "on_before_move", "handlerId": "pinch_boost_water" }
+    ]
+  },
+  {
+    "id": "verdant_surge",
+    "name": "Verdant Surge",
+    "description": "Powers up Grass-type moves when HP drops below one-third.",
+    "hooks": [
+      { "event": "on_before_move", "handlerId": "pinch_boost_grass" }
+    ]
+  },
+  {
+    "id": "intimidating_glare",
+    "name": "Intimidating Glare",
+    "description": "Lowers the Attack stat of opposing creatures upon entering battle.",
+    "hooks": [
+      { "event": "on_switch_in", "handlerId": "lower_foes_atk_on_entry" }
+    ]
+  },
+  {
+    "id": "static_coat",
+    "name": "Static Coat",
+    "description": "Contact with this creature may cause paralysis.",
+    "hooks": [
+      { "event": "on_damage_taken", "handlerId": "paralyze_attacker_on_contact" }
+    ]
+  },
+  {
+    "id": "swift_gale",
+    "name": "Swift Gale",
+    "description": "Grants priority to Flying-type moves while at full HP or in strong wind.",
+    "hooks": [
+      { "event": "on_before_move", "handlerId": "boost_flying_priority" },
+      { "event": "on_weather_set", "handlerId": "react_to_wind_weather" }
+    ]
+  },
+  {
+    "id": "stone_carapace",
+    "name": "Stone Carapace",
+    "description": "Reinforces defenses when struck by a physical attack.",
+    "hooks": [
+      { "event": "on_damage_taken", "handlerId": "raise_def_on_physical_hit" }
+    ]
+  },
+  {
+    "id": "regenerative_sap",
+    "name": "Regenerative Sap",
+    "description": "Restores a fraction of maximum HP upon switching out of battle.",
+    "hooks": [
+      { "event": "on_switch_out", "handlerId": "heal_third_on_switch_out" }
+    ]
+  },
+  {
+    "id": "ember_body",
+    "name": "Ember Body",
+    "description": "Superheated scales may burn contact attackers and restore warmth at turn end.",
+    "hooks": [
+      { "event": "on_damage_taken", "handlerId": "burn_attacker_on_contact" },
+      { "event": "on_end_turn", "handlerId": "cure_freeze_end_turn" }
+    ]
+  },
+  {
+    "id": "keen_reflex",
+    "name": "Keen Reflex",
+    "description": "Prevents accuracy loss and raises Speed when a stat is lowered.",
+    "hooks": [
+      { "event": "on_stat_change", "handlerId": "guard_accuracy_counter_boost_spe" },
+      { "event": "on_field_change", "handlerId": "clear_hazards_awareness" }
+    ]
+  }
+]

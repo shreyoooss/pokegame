@@ -1,0 +1,19 @@
+{
+  "name": "@creature/client",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@creature/content": "workspace:*",
+    "@creature/shared": "workspace:*",
+    "phaser": "^3.86.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "vite": "^6.0.0"
+  }
+}
